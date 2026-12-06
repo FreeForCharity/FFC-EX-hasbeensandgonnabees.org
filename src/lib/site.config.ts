@@ -164,7 +164,7 @@ export const siteConfig: SiteConfig = {
     'Free For Charity connects students, professionals, and businesses with nonprofits to reduce costs and increase revenues—putting more resources back into their missions.',
   shortDescription:
     'Connecting students, professionals, and businesses with nonprofits to reduce costs and increase revenues.',
-  url: 'https://ffcworkingsite1.org',
+  url: 'https://hasbeensandgonnabees.org',
   twitterHandle: '@freeforcharity',
   contactEmail: 'clarkemoyer@freeforcharity.org',
   keywords: [
