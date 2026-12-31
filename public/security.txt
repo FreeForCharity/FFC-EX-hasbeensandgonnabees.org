@@ -16,7 +16,7 @@
 Contact: mailto:clarkemoyer@freeforcharity.org
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://ffcworkingsite1.org/FFC-IN-Footer_Only_Template/.well-known/security.txt
-Canonical: https://ffcworkingsite1.org/FFC-IN-Footer_Only_Template/security.txt
-Policy: https://ffcworkingsite1.org/FFC-IN-Footer_Only_Template/vulnerability-disclosure-policy
-Acknowledgments: https://ffcworkingsite1.org/FFC-IN-Footer_Only_Template/security-acknowledgements
+Canonical: https://hasbeensandgonnabees.org/.well-known/security.txt
+Canonical: https://hasbeensandgonnabees.org/security.txt
+Policy: https://hasbeensandgonnabees.org/vulnerability-disclosure-policy
+Acknowledgments: https://hasbeensandgonnabees.org/security-acknowledgements

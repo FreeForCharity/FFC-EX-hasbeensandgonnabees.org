@@ -164,7 +164,7 @@ export const siteConfig: SiteConfig = {
     'Free For Charity connects students, professionals, and businesses with nonprofits to reduce costs and increase revenues—putting more resources back into their missions.',
   shortDescription:
     'Connecting students, professionals, and businesses with nonprofits to reduce costs and increase revenues.',
-  url: 'https://ffcworkingsite1.org',
+  url: 'https://hasbeensandgonnabees.org',
   twitterHandle: '@freeforcharity',
   contactEmail: 'clarkemoyer@freeforcharity.org',
   keywords: [
@@ -363,3 +363,6 @@ export function donateHref(): string {
 export function volunteerHref(): string {
   return linkOrEmail(siteConfig.volunteerUrl, `Volunteering with ${siteConfig.name}`)
 }
+
+/** The charity these policies speak for. `siteConfig` still holds Free For Charity's own details. */
+export const charityName = '“Has Beens” and “Gonna Bees”'
